@@ -4,7 +4,7 @@ A deep learning conversational chatbot built in **Python** using **TensorFlow/Ke
 
 ---
 
-### ⚙️ Ho It Works
+### ⚙️ How It Works
 
 1. **Text Preprocessing:**
    * Strips punctuation (`string.punctuation`) and converts all user input to lowercase.
